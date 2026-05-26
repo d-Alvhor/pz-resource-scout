@@ -1,0 +1,11 @@
+Enabled,Category,SearchTerms,PreferredZoom,CaptureScreenshot,Notes
+true,Gasolineras,"gas station;fuel;gas",5,true,"Puntos prioritarios para rutas largas."
+true,Generadores,"generator;generators",5,true,"Puede requerir OCR o busqueda por objeto."
+true,Pozos,"well;water well",5,true,"Util para bases autosuficientes."
+true,Policia,"police station;police",5,true,"Armas, municion y equipo."
+true,Hospitales,"hospital;medical center",5,true,"Recursos medicos grandes."
+true,Almacenes,"warehouse;storage;depot",5,true,"Herramientas y material general."
+true,Bomberos,"fire station;fire department",5,true,"Hachas, herramientas y ropa."
+true,Clinicas,"clinic;medical clinic;doctor",5,true,"Recursos medicos pequenos."
+true,Herramientas,"tool store;hardware store;tools",5,true,"Herramientas, clavos, sierras."
+true,Industrial,"industrial;factory;workshop",5,true,"Zonas industriales y talleres."

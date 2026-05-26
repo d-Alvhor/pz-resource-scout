@@ -1,0 +1,13 @@
+{
+  "mapUrl": "https://b42map.com/",
+  "rawResultsCsv": "C:\\Users\\alvar\\Documents\\botProjectZomboid\\output\\raw_results.csv",
+  "cleanResultsCsv": "C:\\Users\\alvar\\Documents\\botProjectZomboid\\output\\pz_resource_scout_results.csv",
+  "summaryCsv": "C:\\Users\\alvar\\Documents\\botProjectZomboid\\output\\pz_resource_scout_summary.csv",
+  "screenshotsFolder": "C:\\Users\\alvar\\Documents\\botProjectZomboid\\screenshots",
+  "waitMapLoadSeconds": 10,
+  "waitSearchSeconds": 4,
+  "maxRetriesPerTerm": 2,
+  "ocrLanguage": "English",
+  "useScreenshots": true,
+  "useOcrFallback": true
+}
